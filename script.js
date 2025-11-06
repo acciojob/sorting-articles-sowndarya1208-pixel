@@ -1,4 +1,6 @@
 //your JS code here. If required.
+
+// Create a new sorted array without modifying the origina
 const bands = [
     'The Plot in You', 
     'The Devil Wears Prada', 
@@ -21,7 +23,8 @@ function strip(bandName) {
 }
 
 // Create a new sorted array without modifying the original
-const sortedBands = [...bands].sort((a, b) => {
+const sortedBands = bands.slice().sort((a, b) => {
+    if (!a || !b) return 0;
     const bandA = strip(a);
     const bandB = strip(b);
     return bandA.localeCompare(bandB);
