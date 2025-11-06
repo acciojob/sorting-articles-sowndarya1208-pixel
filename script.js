@@ -17,12 +17,12 @@ const bando = [
 
         // Function to remove articles for sorting
         function removeArticles(str) {
-            return str.replace(/^(a|an|the)\s+/i, '');
+            console. log( str.replace(/^(a|an|the)\s+/i, ''));
         }
 
         // Sort the array ignoring articles
         const sortedBando = bando.sort((a, b) => {
             const aWithoutArticles = removeArticles(a);
             const bWithoutArticles = removeArticles(b);
-            return aWithoutArticles.localeCompare(bWithoutArticles);
+            console. log(aWithoutArticles.localeCompare(bWithoutArticles));
         });
